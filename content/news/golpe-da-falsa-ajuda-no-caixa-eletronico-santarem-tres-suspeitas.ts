@@ -2,7 +2,7 @@ import type { NewsItem } from "@/lib/types";
 
 export const item: NewsItem = {
   slug: "golpe-da-falsa-ajuda-no-caixa-eletronico-santarem-tres-suspeitas",
-  title: "Golpe da falsa ajuda no caixa: polícia detém três suspeitas em Santarém",
+  title: "Golpe da falsa ajuda no caixa: polícia detém 3 suspeitas em Santarém",
   summary:
     "Em Santarém (PA), duas mulheres foram presas e uma adolescente apreendida sob suspeita de trocar cartões de idosos no caixa. Veja como proteger a família.",
   author: "Equipe Saúde na Minha Vida",
