@@ -5,7 +5,7 @@ import { Container } from "@/components/Container";
 import { JsonLd } from "@/components/listing/JsonLd";
 import { listingMetadata } from "@/components/listing/metadata";
 import { countLabel } from "@/components/listing/paginate";
-import { categories, countByCategory, site, sortedArticles } from "@/lib/articles";
+import { countByCategory, navCategories, site, sortedArticles } from "@/lib/articles";
 import { author } from "@/lib/author";
 import { absoluteUrl, breadcrumbJsonLd } from "@/lib/seo";
 
@@ -123,7 +123,7 @@ export default function AutorPage() {
                 O que cobrimos
               </h2>
               <ul className="mt-3 flex flex-wrap gap-2">
-                {categories.map((c) => (
+                {navCategories.map((c) => (
                   <li key={c.slug}>
                     <Link
                       href={`/categoria/${c.slug}`}

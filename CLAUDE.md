@@ -61,6 +61,12 @@ e burocracia, dia a dia do cuidador). Nada de sintoma, doença, tratamento, rem�
 socorros ou promessa terapêutica. Os 9 guias da categoria `saude` ficam com `noindex: true` e não
 crescem. Detalhes em `docs/padrao-editorial.md` (seção 0).
 
+**"Saúde e Urgências" fora do menu (01/12/2026, decisão do dono):** a categoria `saude` não aparece
+no cabeçalho, no menu do celular, no rodapé, nos chips, na lista lateral nem em "O que cobrimos",
+até o site ter revisor profissional de saúde. As páginas continuam no ar. Quem controla é
+`HIDDEN_FROM_NAV` / `navCategories` em `lib/types.ts`: nenhuma rotina tira `saude` dessa lista,
+troca `navCategories` por `categories` nesses componentes nem cria link de menu para a categoria.
+
 ## Rotina editorial diária (mesma estratégia do Portal da IA)
 
 Meta: pelo menos 10 comparativos + 10 reviews de produto único por dia na Amazon e mais 10 + 10 na Shopee (estilo do Portal da AI, pedido do dono em 16/10) mais 10 guias, em quatro rodadas intercaladas (guias, produtos, guias, produtos), mais as notícias. Seis rotinas automáticas, cada uma com roteiro em `docs/rotinas/` (leia `comum.md` antes):

@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categories } from "@/lib/articles";
+import { navCategories } from "@/lib/articles";
 
 /** Linha de chips de navegação por categoria (rola horizontal no mobile). */
 export function CategoryChips({
@@ -12,7 +12,7 @@ export function CategoryChips({
 }) {
   const items = [
     { href: "/artigos", label: "Todos", key: "todos" },
-    ...categories.map((c) => ({ href: `/categoria/${c.slug}`, label: c.label, key: c.slug })),
+    ...navCategories.map((c) => ({ href: `/categoria/${c.slug}`, label: c.label, key: c.slug })),
     { href: "/reviews", label: "Comparativos", key: "reviews" },
     { href: "/noticias", label: "Notícias", key: "noticias" },
   ];
