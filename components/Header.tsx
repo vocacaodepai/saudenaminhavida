@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categories } from "@/lib/articles";
+import { navCategories } from "@/lib/articles";
 import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
 import { SearchDialog } from "./SearchDialog";
@@ -24,7 +24,7 @@ export const INSTITUTIONAL_NAV = [
 ];
 
 export function Header() {
-  const categoryItems = categories
+  const categoryItems = navCategories
     .filter((c) => c.slug !== "indica")
     .map((c) => ({
       href: `/categoria/${c.slug}`,

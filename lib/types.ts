@@ -59,6 +59,17 @@ export const categories = [
 
 export type Category = (typeof categories)[number]["slug"];
 
+/**
+ * Categorias que existem (as páginas continuam no ar), mas ficam FORA dos menus e blocos de
+ * navegação: cabeçalho, menu do celular, rodapé, chips, lista lateral e "O que cobrimos".
+ * "Saúde e Urgências" saiu do menu em 01/12/2026 (decisão do dono) e só volta quando o site
+ * tiver revisor profissional de saúde. Não tirar daqui sem esse ok.
+ */
+export const HIDDEN_FROM_NAV: readonly Category[] = ["saude"];
+
+/** Categorias exibidas em menus e blocos de navegação. */
+export const navCategories = categories.filter((c) => !HIDDEN_FROM_NAV.includes(c.slug));
+
 /** Dados estruturados de um review de produto (artigos com kind: "review"). */
 export type ReviewData = {
   /** Nome do produto avaliado. */

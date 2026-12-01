@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categories, site } from "@/lib/articles";
+import { navCategories, site } from "@/lib/articles";
 import { author } from "@/lib/author";
 import { Logo } from "./Logo";
 import { ThemeToggle } from "./ThemeToggle";
@@ -71,7 +71,7 @@ export function Footer() {
         <div>
           <h4 className="label-mono text-muted">Categorias</h4>
           <ul className="mt-3 space-y-2 text-sm">
-            {categories.map((c) => (
+            {navCategories.map((c) => (
               <li key={c.slug}>
                 <Link
                   href={`/categoria/${c.slug}`}

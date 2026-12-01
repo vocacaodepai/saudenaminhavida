@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { categories, countByCategory, getPopularArticles } from "@/lib/articles";
+import { countByCategory, getPopularArticles, navCategories } from "@/lib/articles";
 import { author } from "@/lib/author";
 import { AdSlot } from "./AdSlot";
 
@@ -49,7 +49,7 @@ export function CategoryList() {
         Categorias
       </h2>
       <ul className="mt-3 space-y-1">
-        {categories.map((c) => (
+        {navCategories.map((c) => (
           <li key={c.slug}>
             <Link
               href={`/categoria/${c.slug}`}
