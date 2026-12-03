@@ -2,43 +2,44 @@
 // Para publicar, crie content/news/<slug>.ts e rode `npm run check:content`.
 import type { NewsItem } from "@/lib/types";
 
-import { item as i0 } from "./pf-faz-operacao-no-maranhao-contra-golpes-a-idosos-clientes-da-caixa";
-import { item as i1 } from "./cartao-de-idoso-com-senha-anotada-itapiranga-dois-indiciados";
-import { item as i2 } from "./decimo-terceiro-do-cuidador-de-idosos-primeira-parcela-vence-30-de-novembro";
-import { item as i3 } from "./camara-conclui-projeto-que-tira-heranca-por-curatela-abusiva-de-idoso";
-import { item as i4 } from "./golpe-da-falsa-ajuda-no-caixa-eletronico-santarem-tres-suspeitas";
-import { item as i5 } from "./inss-envia-aviso-por-whatsapp-sobre-documentos-pendentes";
-import { item as i6 } from "./mutirao-do-inss-28-e-29-de-novembro-vagas-pericia-avaliacao-social";
-import { item as i7 } from "./mp-do-ceara-suspeito-golpe-idosos-saques-no-banco-itarema";
-import { item as i8 } from "./senado-aprova-inclusao-digital-de-idosos-projeto-vai-a-sancao";
-import { item as i9 } from "./banco-deve-cancelar-r-28-9-mil-apos-golpe-da-falsa-central-em-idoso-em-sc";
-import { item as i10 } from "./sms-falso-sobre-prova-de-vida-do-inss-ameaca-suspender-beneficio";
-import { item as i11 } from "./idoso-de-65-anos-perde-r-28-mil-em-golpe-da-falsa-audiencia-judicial-virtual-em-mt";
-import { item as i12 } from "./justica-libera-r-2-77-bilhoes-em-atrasados-do-inss-para-179-mil-pessoas";
-import { item as i13 } from "./advogado-e-apresentador-e-preso-em-belem-por-suspeita-de-estelionato-contra-idosos-do-inss";
-import { item as i14 } from "./aposentadoria-em-2027-regras-de-transicao-do-inss-ficam-mais-exigentes";
-import { item as i15 } from "./calendario-inss-novembro-2026-pagamentos-24-de-novembro-a-7-de-dezembro";
-import { item as i16 } from "./dupla-e-presa-apos-golpe-no-caixa-eletronico-contra-idoso-de-76-anos-em-sumare";
-import { item as i17 } from "./dupla-e-presa-em-manaus-apos-usar-celular-de-idosa-de-62-anos-para-fazer-transferencias";
-import { item as i18 } from "./idoso-de-89-anos-perde-quase-r-17-mil-em-golpe-da-troca-de-cartao-em-sp";
-import { item as i19 } from "./inss-vai-ampliar-prazo-de-analise-do-bpc-para-90-dias-em-2027";
-import { item as i20 } from "./pf-faz-3a-fase-da-operacao-borgias-contra-fraude-no-inss-com-idosos-usados-como-titulares";
-import { item as i21 } from "./reajuste-do-inss-em-2027-previsao-e-de-4-93-e-teto-pode-chegar-a-r-8-893";
-import { item as i22 } from "./ex-funcionaria-de-banco-e-presa-no-para-suspeita-de-desviar-r-189-mil-de-clientes-idosos";
-import { item as i23 } from "./mulher-e-presa-em-canoas-por-fazer-emprestimos-consignados-no-nome-de-idosos";
-import { item as i24 } from "./inss-desmente-boato-de-bloqueio-de-beneficio-por-falta-de-biometria-ate-20-de-novembro";
-import { item as i25 } from "./inss-passa-a-permitir-prova-de-vida-pelo-celular-para-reativar-beneficio-suspenso";
-import { item as i26 } from "./pc-mg-prende-nove-suspeitos-de-golpe-do-falso-cancelamento-de-descontos-em-bh";
-import { item as i27 } from "./agencias-do-inss-ficam-sem-atendimento-presencial-em-30-de-outubro-e-2-de-novembro";
-import { item as i28 } from "./policia-do-rio-faz-buscas-contra-grupo-que-usava-marca-de-banco-para-golpes-em-idosos";
-import { item as i29 } from "./trio-e-condenado-em-votuporanga-por-golpe-com-falsos-documentos-do-inss";
-import { item as i30 } from "./idosos-tem-prioridade-na-fila-e-podem-votar-acompanhados-no-segundo-turno";
-import { item as i31 } from "./receita-abre-consulta-ao-lote-residual-de-restituicao-do-imposto-de-renda";
-import { item as i32 } from "./suspeita-de-golpe-do-amor-contra-idoso-de-74-anos-e-presa-em-minas";
-import { item as i33 } from "./voto-no-segundo-turno-vale-como-prova-de-vida-do-inss";
-import { item as i34 } from "./mpf-denuncia-grupo-fraude-bpc-pessoas-ficticias-minas-gerais";
-import { item as i35 } from "./golpe-falso-curso-celular-idoso-jundiai-reconhecimento-facial";
-import { item as i36 } from "./golpe-do-14-salario-inss-alerta-caixa-aposentados";
+import { item as i0 } from "./prova-de-vida-do-inss-voto-atualizou-22-milhoes-de-beneficios";
+import { item as i1 } from "./pf-faz-operacao-no-maranhao-contra-golpes-a-idosos-clientes-da-caixa";
+import { item as i2 } from "./cartao-de-idoso-com-senha-anotada-itapiranga-dois-indiciados";
+import { item as i3 } from "./decimo-terceiro-do-cuidador-de-idosos-primeira-parcela-vence-30-de-novembro";
+import { item as i4 } from "./camara-conclui-projeto-que-tira-heranca-por-curatela-abusiva-de-idoso";
+import { item as i5 } from "./golpe-da-falsa-ajuda-no-caixa-eletronico-santarem-tres-suspeitas";
+import { item as i6 } from "./inss-envia-aviso-por-whatsapp-sobre-documentos-pendentes";
+import { item as i7 } from "./mutirao-do-inss-28-e-29-de-novembro-vagas-pericia-avaliacao-social";
+import { item as i8 } from "./mp-do-ceara-suspeito-golpe-idosos-saques-no-banco-itarema";
+import { item as i9 } from "./senado-aprova-inclusao-digital-de-idosos-projeto-vai-a-sancao";
+import { item as i10 } from "./banco-deve-cancelar-r-28-9-mil-apos-golpe-da-falsa-central-em-idoso-em-sc";
+import { item as i11 } from "./sms-falso-sobre-prova-de-vida-do-inss-ameaca-suspender-beneficio";
+import { item as i12 } from "./idoso-de-65-anos-perde-r-28-mil-em-golpe-da-falsa-audiencia-judicial-virtual-em-mt";
+import { item as i13 } from "./justica-libera-r-2-77-bilhoes-em-atrasados-do-inss-para-179-mil-pessoas";
+import { item as i14 } from "./advogado-e-apresentador-e-preso-em-belem-por-suspeita-de-estelionato-contra-idosos-do-inss";
+import { item as i15 } from "./aposentadoria-em-2027-regras-de-transicao-do-inss-ficam-mais-exigentes";
+import { item as i16 } from "./calendario-inss-novembro-2026-pagamentos-24-de-novembro-a-7-de-dezembro";
+import { item as i17 } from "./dupla-e-presa-apos-golpe-no-caixa-eletronico-contra-idoso-de-76-anos-em-sumare";
+import { item as i18 } from "./dupla-e-presa-em-manaus-apos-usar-celular-de-idosa-de-62-anos-para-fazer-transferencias";
+import { item as i19 } from "./idoso-de-89-anos-perde-quase-r-17-mil-em-golpe-da-troca-de-cartao-em-sp";
+import { item as i20 } from "./inss-vai-ampliar-prazo-de-analise-do-bpc-para-90-dias-em-2027";
+import { item as i21 } from "./pf-faz-3a-fase-da-operacao-borgias-contra-fraude-no-inss-com-idosos-usados-como-titulares";
+import { item as i22 } from "./reajuste-do-inss-em-2027-previsao-e-de-4-93-e-teto-pode-chegar-a-r-8-893";
+import { item as i23 } from "./ex-funcionaria-de-banco-e-presa-no-para-suspeita-de-desviar-r-189-mil-de-clientes-idosos";
+import { item as i24 } from "./mulher-e-presa-em-canoas-por-fazer-emprestimos-consignados-no-nome-de-idosos";
+import { item as i25 } from "./inss-desmente-boato-de-bloqueio-de-beneficio-por-falta-de-biometria-ate-20-de-novembro";
+import { item as i26 } from "./inss-passa-a-permitir-prova-de-vida-pelo-celular-para-reativar-beneficio-suspenso";
+import { item as i27 } from "./pc-mg-prende-nove-suspeitos-de-golpe-do-falso-cancelamento-de-descontos-em-bh";
+import { item as i28 } from "./agencias-do-inss-ficam-sem-atendimento-presencial-em-30-de-outubro-e-2-de-novembro";
+import { item as i29 } from "./policia-do-rio-faz-buscas-contra-grupo-que-usava-marca-de-banco-para-golpes-em-idosos";
+import { item as i30 } from "./trio-e-condenado-em-votuporanga-por-golpe-com-falsos-documentos-do-inss";
+import { item as i31 } from "./idosos-tem-prioridade-na-fila-e-podem-votar-acompanhados-no-segundo-turno";
+import { item as i32 } from "./receita-abre-consulta-ao-lote-residual-de-restituicao-do-imposto-de-renda";
+import { item as i33 } from "./suspeita-de-golpe-do-amor-contra-idoso-de-74-anos-e-presa-em-minas";
+import { item as i34 } from "./voto-no-segundo-turno-vale-como-prova-de-vida-do-inss";
+import { item as i35 } from "./mpf-denuncia-grupo-fraude-bpc-pessoas-ficticias-minas-gerais";
+import { item as i36 } from "./golpe-falso-curso-celular-idoso-jundiai-reconhecimento-facial";
+import { item as i37 } from "./golpe-do-14-salario-inss-alerta-caixa-aposentados";
 
 export const news: NewsItem[] = [
   i0,
@@ -78,4 +79,5 @@ export const news: NewsItem[] = [
   i34,
   i35,
   i36,
+  i37,
 ];
