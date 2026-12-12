@@ -12,7 +12,7 @@ import {
   type Article,
   type Category,
   articles,
-  categories,
+  navCategories,
   getArticlesByCategory,
   getPopularArticles,
   getReviews,
@@ -67,7 +67,7 @@ function featuredSlugs(exclude: string[], limit = 5): string[] {
     .map((a) => a.slug);
 }
 
-function CategoryBlock({ category, items }: { category: (typeof categories)[number]; items: Article[] }) {
+function CategoryBlock({ category, items }: { category: (typeof navCategories)[number]; items: Article[] }) {
   return (
     <section aria-label={category.label}>
       <SectionHeading
@@ -105,7 +105,7 @@ export default function Home() {
     .slice(0, PRODUCT_SECTION);
   for (const p of aiIndicaPicks) shown.add(p.slug);
 
-  const categoryBlocks = categories
+  const categoryBlocks = navCategories
     .filter((c) => c.slug !== "indica")
     .map((c) => ({
       category: c,
@@ -265,7 +265,7 @@ export default function Home() {
               </div>
               <div className="border-l border-white/15 pl-4">
                 <dt className="label-mono text-ink-foreground/60">Categorias</dt>
-                <dd className="mt-1 font-mono text-2xl font-semibold text-white">{categories.length}</dd>
+                <dd className="mt-1 font-mono text-2xl font-semibold text-white">{navCategories.length}</dd>
               </div>
             </dl>
           </div>
