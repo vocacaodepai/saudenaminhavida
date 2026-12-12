@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { InstitutionalPage, institutionalMetadata } from "@/components/InstitutionalPage";
-import { categories, site } from "@/lib/articles";
+import { navCategories, site } from "@/lib/articles";
 import { author } from "@/lib/author";
 
 const PATH = "/sobre";
@@ -46,7 +46,7 @@ export default function SobrePage() {
         sozinha. As categorias do site refletem as situações mais comuns:
       </p>
       <ul>
-        {categories.map((c) => (
+        {navCategories.map((c) => (
           <li key={c.slug}>
             <Link href={`/categoria/${c.slug}`}>{c.label}</Link>: {c.description}
           </li>
