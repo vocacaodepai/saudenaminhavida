@@ -3,39 +3,35 @@ import type { Article } from "@/lib/types";
 export const article: Article = {
   slug: "carrinho-de-feira-para-idoso-comparativo-de-modelos-mor",
   title: "Carrinho de feira para idoso: comparativo de 2 modelos Mor",
-  seoTitle: "Carrinho de feira Mor: To Go Plus ou Cargo Multiuso",
+  seoTitle: "Carrinho de feira Mor: Bag To Go ou Cargo Multiuso",
   excerpt:
-    "Carrinho de feira para idoso: compare Mor To Go Plus e Cargo Multiuso em peso, rodas, freios, medidas, garantia e faixa de preço antes de comprar.",
+    "Carrinho de feira para idoso: compare Mor Bag To Go e Cargo Multiuso em peso, rodas, freios, medidas, garantia e faixa de preço antes de comprar.",
   metaDescription:
-    "Carrinho de feira para idoso: compare Mor To Go Plus e Cargo Multiuso em peso, rodas, freios, medidas, garantia e faixa de preço antes de comprar.",
+    "Carrinho de feira para idoso: compare Mor Bag To Go e Cargo Multiuso em peso, rodas, freios, medidas, garantia e faixa de preço antes de comprar.",
   category: "indica",
   date: "2026-11-30",
   readTime: 7,
   imageQuery: "folding shopping trolley market",
   coverImage: {
-    url: "/images/products/comparativo-carrinho-de-feira-mor.jpg",
+    url: "/images/products/comparativo-carrinho-de-feira-mor-bag-to-go.jpg",
     width: 1600,
     height: 900,
     credit: "Mor (imagens oficiais dos produtos)",
-    creditUrl: "https://www.lojamor.com.br/carrinho-de-compras-to-go-plus-preto-002465/p",
+    creditUrl: "https://empresas.mor.com.br/produto/carrinho-de-compras-leva-tudo-bag-to-go-563",
     fit: "contain",
   },
   seed: 9383,
   kind: "guia",
   author: "Equipe Saúde na Minha Vida",
   keyPoints: [
-    "O Mor To Go Plus (002465) é o carrinho de feira com sacola: pela ficha, pesa cerca de 2,5 kg, leva 40 litros com peso máximo recomendado de 40 kg e é dobrável.",
+    "O Mor Bag To Go (002498) é o carrinho de feira com bolsa: pela ficha, pesa cerca de 1,5 kg, leva até 30 kg e tem bolsa removível.",
     "O Mor Cargo Multiuso (002467) é um carrinho de puxar com quatro rodas, freio nas dianteiras e capacidade de 90 kg, mas pesa cerca de 8,5 kg vazio.",
-    "Em 30/11/2026, a faixa consultada na internet ia de R$ 132 a R$ 172 no To Go Plus e de R$ 404 a R$ 654 no Cargo Multiuso. Os dois têm garantia de 90 dias.",
+    "Em 30/11/2026, a faixa consultada na internet no Cargo Multiuso ia de R$ 404 a R$ 654. Para o Bag To Go, consulte na Amazon. Os dois têm garantia de 90 dias.",
   ],
   sources: [
     {
-      label: "Loja Mor: Carrinho de Compras To Go Plus (002465)",
-      url: "https://www.lojamor.com.br/carrinho-de-compras-to-go-plus-preto-002465/p",
-    },
-    {
-      label: "Mor Empresas: ficha do Carrinho de Compras To Go Plus",
-      url: "https://empresas.mor.com.br/produto/carrinho-de-compras-to-go-plus-558",
+      label: "Mor Empresas: ficha do Carrinho de Compras Leva Tudo Bag To Go",
+      url: "https://empresas.mor.com.br/produto/carrinho-de-compras-leva-tudo-bag-to-go-563",
     },
     {
       label: "Loja Mor: Carrinho Cargo Multiuso (002467)",
@@ -49,50 +45,50 @@ export const article: Article = {
   content: `
 <div class="callout-box callout-tip"><span class="callout-label">Transparência</span><p>Como Associado da Amazon, o site pode ganhar comissão por compras feitas pelos links deste artigo, sem custo extra para você. A análise vem das fichas oficiais da Mor, sem teste físico nosso. A faixa de preço e a nota de compradores vêm de consulta na internet, não são uma oferta garantida da Amazon: confira o valor antes de comprar.</p></div>
 
-<p>Um <strong>carrinho de feira para idoso</strong> troca o peso das sacolas nas mãos por rodas. Entre os modelos da Mor, o To Go Plus é leve, com sacola fechada, para a compra de poucos quarteirões. O Cargo Multiuso é um carrinho de quatro rodas, bem maior, para volumes grandes e pesados.</p>
+<p>Um <strong>carrinho de feira para idoso</strong> troca o peso das sacolas nas mãos por rodas. Entre os modelos da Mor, o Bag To Go é leve, com bolsa fechada, para a compra de poucos quarteirões. O Cargo Multiuso é um carrinho de quatro rodas, bem maior, para volumes grandes e pesados.</p>
 
 <p>Imagine sua mãe voltando da feira com uma sacola em cada mão, parando no meio da calçada para trocar de lado. Um carrinho pode deixar esse caminho mais tranquilo, desde que combine com a rua, o portão, o elevador e a força de quem vai usar. Capacidade alta, sozinha, não resolve isso.</p>
 
 <h2>O que olhar em um carrinho de feira para idoso</h2>
 <p>Comece pelo trajeto. Há degraus na saída de casa? O elevador é estreito? A volta tem ladeira? Essas respostas eliminam modelos antes mesmo de comparar preço. Vale anotar a largura das passagens com uma fita métrica.</p>
 <p>Depois olhe o peso do carrinho vazio, porque é ele que será levantado no porta-malas ou em um degrau. A capacidade informada pelo fabricante é um limite do produto, não uma meta. Mesmo que o carrinho aguente muito, quem puxa precisa conseguir conduzir e parar sem esforço excessivo.</p>
-<p>Quem prefere o formato mais simples pode ver a <a href="/artigos/carrinho-de-feira-para-idoso-analise-mor-bag-to-go">análise do Mor Bag To Go</a>, outro modelo da mesma marca. E quem divide a tarefa com a família ganha tempo ao planejar as <a href="/artigos/compras-do-mes-para-idoso-como-organizar-mercado-e-entregas">compras do mês e as entregas</a>.</p>
+<p>Para mais detalhes do modelo leve, veja a <a href="/artigos/carrinho-de-feira-para-idoso-analise-mor-bag-to-go">análise do Mor Bag To Go</a>. E quem divide a tarefa com a família ganha tempo ao planejar as <a href="/artigos/compras-do-mes-para-idoso-como-organizar-mercado-e-entregas">compras do mês e as entregas</a>.</p>
 
-<h2>Tabela comparativa: To Go Plus e Cargo Multiuso</h2>
+<h2>Tabela comparativa: Bag To Go e Cargo Multiuso</h2>
 <p>Preços consultados na internet em 30/11/2026, na loja oficial da Mor e em outros varejistas. Não são o preço da Amazon. A nota de compradores vem de anúncios na Amazon localizados por busca na mesma data.</p>
 <table>
 <thead>
 <tr><th>Modelo</th><th>Faixa de preço</th><th>Nota de compradores</th></tr>
 </thead>
 <tbody>
-<tr><td>To Go Plus 002465</td><td>R$ 132 a R$ 172</td><td>Entre 4,2 e 4,5 de 5, com cerca de 30 avaliações</td></tr>
+<tr><td>Bag To Go 002498</td><td>Consulte na Amazon</td><td>Não consultada</td></tr>
 <tr><td>Cargo Multiuso 002467</td><td>R$ 404 a R$ 654</td><td>4,7 de 5, com 36 avaliações</td></tr>
 </tbody>
 </table>
 <p>As amostras de avaliações são pequenas. Já os dados abaixo vêm das fichas oficiais; onde elas não informam, está escrito.</p>
 <table>
 <thead>
-<tr><th>Item</th><th>To Go Plus</th><th>Cargo Multiuso</th></tr>
+<tr><th>Item</th><th>Bag To Go</th><th>Cargo Multiuso</th></tr>
 </thead>
 <tbody>
-<tr><td>Formato</td><td>Sacola sobre duas rodas, com apoio</td><td>Cesto aberto sobre quatro rodas</td></tr>
-<tr><td>Peso vazio</td><td>2,455 kg</td><td>8,527 kg</td></tr>
-<tr><td>Capacidade</td><td>40 L, máximo recomendado de 40 kg</td><td>90 kg</td></tr>
-<tr><td>Estrutura</td><td>Aço, alça e rodas em ABS</td><td>Aço e polipropileno</td></tr>
-<tr><td>Tecido</td><td>Poliéster com revestimento de PVC</td><td>Duplo e impermeável</td></tr>
+<tr><td>Formato</td><td>Bolsa sobre duas rodas, com apoio</td><td>Cesto aberto sobre quatro rodas</td></tr>
+<tr><td>Peso vazio</td><td>1,558 kg</td><td>8,527 kg</td></tr>
+<tr><td>Capacidade</td><td>Até 30 kg</td><td>90 kg</td></tr>
+<tr><td>Estrutura</td><td>Aço, rodas de ABS e EVA</td><td>Aço e polipropileno</td></tr>
+<tr><td>Tecido</td><td>Poliéster, removível</td><td>Duplo e impermeável</td></tr>
 <tr><td>Freios</td><td>Não informados</td><td>Nas rodas dianteiras</td></tr>
-<tr><td>Rodas</td><td>Descritas como largas, sem medida</td><td>17 cm de diâmetro e 9,5 cm de largura</td></tr>
+<tr><td>Rodas</td><td>Descritas como grandes, sem medida</td><td>17 cm de diâmetro e 9,5 cm de largura</td></tr>
 <tr><td>Medida fechado</td><td>Não informada</td><td>73 x 56,5 x 17 cm</td></tr>
 <tr><td>Garantia</td><td>90 dias</td><td>90 dias</td></tr>
 </tbody>
 </table>
 
-<h2>Mor To Go Plus 002465: leve e com sacola fechada</h2>
-<figure><img src="/images/products/carrinho-de-compras-mor-to-go-plus-002465.jpg" alt="Carrinho de compras Mor To Go Plus preto, com sacola, alça arredondada e duas rodas" width="1000" height="1000" loading="lazy"><figcaption>Foto: Mor (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B099S8VYM9?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Mor To Go Plus na Amazon agora ↗</a></div>
-<p>A <a href="https://www.lojamor.com.br/carrinho-de-compras-to-go-plus-preto-002465/p" rel="noopener noreferrer" target="_blank">página do To Go Plus na Loja Mor</a> descreve um carrinho dobrável de aço, com alça e rodas em ABS (um tipo de plástico). A sacola sai da estrutura, o tecido é lavável e a boca fecha com corda. Nas fotos oficiais aparecem também uma aba superior, duas rodas e um apoio na parte da frente.</p>
-<p>A <a href="https://empresas.mor.com.br/produto/carrinho-de-compras-to-go-plus-558" rel="noopener noreferrer" target="_blank">ficha para empresas</a> registra peso de 2,455 kg e os números 0,990 de altura, 0,320 de largura e 0,495 de comprimento. O campo está rotulado em centímetros, mas os valores só fazem sentido em metros: cerca de 99 x 32 x 49,5 cm. Se o espaço para guardar for justo, confirme com o vendedor.</p>
-<p>O anúncio da Amazon é de cores sortidas, então confira a cor antes de fechar. Compare também o código 002465, porque a Mor vende outros carrinhos com nomes parecidos. Se a descrição do anúncio divergir da ficha oficial, por exemplo no número de rodas, pergunte antes de comprar.</p>
+<h2>Mor Bag To Go 002498: leve e com bolsa removível</h2>
+<figure><img src="/images/products/mor-bag-to-go.jpg" alt="Quatro carrinhos Mor Bag To Go lado a lado, nas cores vermelho, azul, preto e cinza" width="1000" height="1000" loading="lazy"><figcaption>Foto: Mor (imagem oficial do produto)</figcaption></figure>
+<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B07738BJD5?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Mor Bag To Go na Amazon agora ↗</a></div>
+<p>A <a href="https://empresas.mor.com.br/produto/carrinho-de-compras-leva-tudo-bag-to-go-563" rel="noopener noreferrer" target="_blank">ficha oficial do Bag To Go</a> descreve um carrinho de duas rodas com estrutura de aço, rodas grandes de ABS e EVA e uma bolsa de poliéster removível, com bolsos e fechamento por corda. Um apoio o mantém firme na vertical enquanto se faz a compra.</p>
+<p>A ficha registra peso líquido de 1,558 kg e os números 0,960 de altura, 0,285 de largura e 0,350 de comprimento. O campo está rotulado em centímetros, mas os valores só fazem sentido em metros: cerca de 96 x 28,5 x 35 cm. Ela não descreve como o carrinho dobra, então pergunte ao vendedor se o espaço para guardar for justo.</p>
+<p>O link da Amazon é da cor preta. Compare também o código 002498, porque a Mor vende outros carrinhos com nomes parecidos.</p>
 <h3>Para quem combina</h3>
 <ul>
 <li>Quem faz a feira ou o mercado perto de casa, em quantidade moderada.</li>
@@ -101,7 +97,7 @@ export const article: Article = {
 <h3>Pontos de atenção</h3>
 <ul>
 <li>A ficha não cita freios: não o deixe solto em rampa.</li>
-<li>Quarenta quilos é muito para puxar. Divida a compra em duas idas ou peça entrega do que for pesado.</li>
+<li>O limite de 30 kg é o teto, não a meta. Divida a compra em duas idas ou peça entrega do que for pesado.</li>
 <li>A ficha não fala em isolamento térmico, então gelados pedem outra proteção.</li>
 </ul>
 
@@ -124,16 +120,16 @@ export const article: Article = {
 </ul>
 
 <h2>Variação de preço entre as lojas</h2>
-<p>No To Go Plus, os valores vistos em 30/11/2026 foram de cerca de R$ 132, em promoção na loja da própria Mor, a R$ 172, preço cheio da mesma loja, com outros varejistas no meio. No Cargo Multiuso a distância é maior: de cerca de R$ 404 a R$ 654 entre varejistas.</p>
+<p>No Cargo Multiuso, os valores vistos em 30/11/2026 foram de cerca de R$ 404 a R$ 654 entre varejistas. Para o Bag To Go não temos faixa consultada, então consulte na Amazon.</p>
 <p>Parte dessa diferença vem de promoções de fim de novembro, forma de pagamento e frete. Compare o total, confirme o código do modelo e desconfie de preço muito abaixo da faixa. O guia de <a href="/artigos/compras-online-para-idoso-como-comprar-com-seguranca-e-conferir-a-loja">compras online com segurança</a> mostra como conferir a loja antes de pagar.</p>
 
 <h2>Qual escolher em cada situação</h2>
 <ul>
-<li><strong>Feira da semana, a pé:</strong> To Go Plus, mais leve e estreito.</li>
-<li><strong>Prédio com elevador pequeno:</strong> To Go Plus, desde que as medidas caibam.</li>
+<li><strong>Feira da semana, a pé:</strong> Bag To Go, mais leve e estreito.</li>
+<li><strong>Prédio com elevador pequeno:</strong> Bag To Go, desde que as medidas caibam.</li>
 <li><strong>Compra grande levada por um familiar:</strong> Cargo Multiuso.</li>
 <li><strong>Parar sem o carrinho andar:</strong> Cargo Multiuso, o único com freios informados.</li>
-<li><strong>Orçamento mais curto:</strong> To Go Plus.</li>
+<li><strong>Pouca força nos braços:</strong> Bag To Go, o mais leve.</li>
 </ul>
 <p>Para os <a href="/artigos/passeios-curtos-com-idosos-como-planejar-saidas-confortaveis">passeios curtos em família</a>, o modelo grande leva os volumes, e uma <a href="/artigos/caixa-termica-para-passeios-com-idosos-comparativo-de-modelos-soprano">caixa térmica para passeios</a> cuida do que precisa ficar fresco. Documentos, chaves e celular ficam melhor junto ao corpo, como mostra o checklist da <a href="/artigos/bolsa-de-saida-do-idoso-o-que-levar-em-passeios-e-consultas-checklist-do-cuidador">bolsa de saída do idoso</a>.</p>
 
@@ -154,12 +150,12 @@ export const article: Article = {
     {
       question: "Qual carrinho de feira é mais leve para uma pessoa idosa?",
       answer:
-        "Entre os dois comparados, o Mor To Go Plus, com 2,455 kg na ficha do fabricante. O Cargo Multiuso pesa 8,527 kg vazio. Considere também o peso da compra: o conjunto precisa ser conduzido com calma, inclusive em ladeiras, rampas e calçadas irregulares.",
+        "Entre os dois comparados, o Mor Bag To Go, com 1,558 kg na ficha do fabricante. O Cargo Multiuso pesa 8,527 kg vazio. Considere também o peso da compra: o conjunto precisa ser conduzido com calma, inclusive em ladeiras, rampas e calçadas irregulares.",
     },
     {
-      question: "Quanto peso aguenta o carrinho Mor To Go Plus?",
+      question: "Quanto peso aguenta o carrinho Mor Bag To Go?",
       answer:
-        "A Mor informa capacidade de 40 litros e peso máximo recomendado de 40 kg para o modelo 002465. Esse é o limite do produto, não uma indicação de quanto cada pessoa deve puxar. Para quem vai conduzir sozinho, cargas menores e entregas costumam ser mais práticas.",
+        "A Mor informa que a estrutura de aço do modelo 002498 comporta até 30 kg. Esse é o limite do produto, não uma indicação de quanto cada pessoa deve puxar. Para quem vai conduzir sozinho, cargas menores e entregas costumam ser mais práticas.",
     },
     {
       question: "O Carrinho Cargo Multiuso da Mor tem freio?",
@@ -174,7 +170,7 @@ export const article: Article = {
     {
       question: "Qual é a garantia dos carrinhos de compras da Mor?",
       answer:
-        "As fichas consultadas informam garantia de 90 dias para o To Go Plus e para o Cargo Multiuso. Guarde a nota fiscal, confira o produto assim que chegar e veja no anúncio quem vende e como funciona a troca. As condições podem mudar, então confirme antes de comprar.",
+        "As fichas consultadas informam garantia de 90 dias para o Bag To Go e para o Cargo Multiuso. Guarde a nota fiscal, confira o produto assim que chegar e veja no anúncio quem vende e como funciona a troca. As condições podem mudar, então confirme antes de comprar.",
     },
   ],
 };
