@@ -51,7 +51,7 @@ export const article: Article = {
     },
   ],
   content: `
-<div class="callout-box callout-tip"><span class="callout-label">Transparência</span><p>Este artigo tem links de afiliado: como Associado da Amazon, o site ganha comissão por compras qualificadas, sem custo extra para você. A análise vem das páginas e dos manuais dos fabricantes; não testamos os produtos. A faixa de preço e a nota de compradores vêm de consulta na internet (não só da Amazon) e mudam com o tempo.</p></div>
+<div class="callout-box callout-tip"><span class="callout-label">Transparência</span><p>Este artigo tem links de afiliado: como Associado da Amazon e afiliado da Shopee, o site ganha comissão por compras qualificadas, sem custo extra para você. A análise vem das páginas e dos manuais dos fabricantes; não testamos os produtos. A faixa de preço e a nota de compradores vêm de consulta na internet (não só da Amazon) e mudam com o tempo.</p></div>
 
 <p>O <strong>espumador de leite para idoso</strong> é uma jarra elétrica que aquece o leite sem usar a boca do fogão: a pessoa despeja, escolhe a função no botão e espera a luz avisar. Comparamos o Electrolux EMF10, o WAP WE300 e o Oster OMLK100, três modelos de quatro funções com capacidade parecida.</p>
 
@@ -100,13 +100,13 @@ export const article: Article = {
 
 <h2>WAP WE300: o mais leve e, na consulta, o mais barato</h2>
 <figure><img src="/images/products/espumador-de-leite-wap-we300.png" alt="Espumador de leite WAP WE300 preto com botões na frente" width="1000" height="1000" loading="lazy"><figcaption>Foto: WAP (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0F63P6Q9C?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar WAP WE300 127 V na Amazon agora ↗</a></div>
 <div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0F63PDJ61?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar WAP WE300 220 V na Amazon agora ↗</a></div>
 <p>O WE300 vem com dois acessórios, um para espumar e outro para misturar, presos por ímã no fundo da jarra. Quando termina, a luz pisca cinco vezes e ele desliga sozinho, e um termostato impede o uso enquanto ainda está quente. O <a href="https://mais.conteudo.wap.ind.br/wap/produtos/cozinha/espumador_de_leite/espumador_de_leite_we300_fw011233_fw011234/arquivos/manual/manual_espumador_de_leite_we300_fw011233_fw011234.pdf" rel="noopener noreferrer" target="_blank">manual</a> permite leite e bebidas de chocolate quente.</p>
 <p><strong>Para quem combina:</strong> quem tem pouca força no pulso ou quer gastar menos.</p>
 <p><strong>Pontos de atenção:</strong></p>
 <ul>
 <li>A limpeza pede mais cuidado: o manual proíbe pôr o aparelho sob água corrente.</li>
+<li>O link acima é da versão de 220 V: a de 127 V estava sem estoque na última conferência.</li>
 <li>O cabo tem 70 cm, então a tomada precisa estar perto.</li>
 <li>Há números diferentes entre a loja (350 ml para aquecer) e a tabela do manual (300 ml). Siga as marcas de nível dentro da jarra.</li>
 <li>A garantia de 21 meses além dos 90 dias legais não cobre botões, alça, base, vedações e peças plásticas.</li>
@@ -114,12 +114,13 @@ export const article: Article = {
 
 <h2>Oster OMLK100: o que tem mais avaliações</h2>
 <figure><img src="/images/products/espumador-de-leite-oster-omlk100.jpg" alt="Espumador de leite Oster OMLK100 preto com tampa transparente" width="1000" height="1000" loading="lazy"><figcaption>Foto: Oster (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0BYB7WKJR?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Oster OMLK100 127 V na Amazon agora ↗</a></div>
+<div class="buy-btn"><a href="https://s.shopee.com.br/2qWvUZFKhg" rel="sponsored noopener noreferrer" target="_blank">Comprar Oster 4 em 1 na Shopee agora ↗</a></div>
 <div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0BYBFWDNX?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Oster OMLK100 220 V na Amazon agora ↗</a></div>
 <p>A tampa transparente do OMLK100 deixa ver o leite sem abrir, e a base antiderrapante guarda o fio. Ele desliga sozinho no fim do ciclo e entra em modo de segurança, com todas as luzes piscando, depois de 5 usos seguidos sem intervalo. Segundo o manual, o interior pode ser enxaguado na torneira, desde que o aparelho não seja mergulhado e a base não molhe.</p>
 <p><strong>Para quem combina:</strong> quem quer acompanhar o preparo pela tampa e dá peso à opinião de muitos compradores.</p>
 <p><strong>Pontos de atenção:</strong></p>
 <ul>
+<li>No anúncio da Shopee, confira a voltagem e o modelo antes de fechar o pedido.</li>
 <li>A garantia é de 12 meses e exclui peças de plástico e vidro e o cabo.</li>
 <li>Não tire a jarra da base com ele funcionando. Para interromper, aperte o botão antes.</li>
 <li>Na consulta de 14/12, a loja da própria Oster mostrava o produto esgotado.</li>

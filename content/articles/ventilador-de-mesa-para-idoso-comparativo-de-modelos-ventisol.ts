@@ -43,7 +43,7 @@ export const article: Article = {
     },
   ],
   content: `
-<div class="callout-box callout-tip"><span class="callout-label">Transparência</span><p>Este artigo tem links de afiliado: como Associado da Amazon, o site ganha comissão por compras qualificadas, sem custo extra para você. A análise vem da ficha técnica oficial do fabricante; não testamos o produto. A faixa de preço e a nota de compradores vêm de consulta na internet (não só da Amazon) e mudam com o tempo; confira antes de comprar.</p></div>
+<div class="callout-box callout-tip"><span class="callout-label">Transparência</span><p>Este artigo tem links de afiliado: como Associado da Amazon e afiliado da Shopee, o site ganha comissão por compras qualificadas, sem custo extra para você. A análise vem da ficha técnica oficial do fabricante; não testamos o produto. A faixa de preço e a nota de compradores vêm de consulta na internet (não só da Amazon) e mudam com o tempo; confira antes de comprar.</p></div>
 
 <p>O <strong>ventilador de mesa para idoso</strong> mais adequado é o que cabe no lugar certo, fica firme na superfície, tem grade que protege as pás e comandos simples de usar. Neste comparativo olhamos três tamanhos da linha Turbo 6P, da Ventisol, marca brasileira com loja oficial: 30, 40 e 50 cm, todos na cor preta. Medidas, potência, vazão e garantia vêm só da página oficial de cada modelo.</p>
 
@@ -94,14 +94,14 @@ export const article: Article = {
 
 <h2>Ventisol Turbo 6P 40 cm: o tamanho intermediário</h2>
 <figure><img src="/images/products/ventisol-turbo-6p-40cm.jpg" alt="Ventilador de mesa Ventisol Turbo 6P 40 cm preto com hélice de 6 pás cinza e base larga" width="1000" height="1000" loading="lazy"><figcaption>Foto: Ventisol (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B074JGS6XX?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Ventisol Turbo 6P 40 cm na Amazon agora ↗</a></div>
+<div class="buy-btn"><a href="https://s.shopee.com.br/8VBIdmk7RC" rel="sponsored noopener noreferrer" target="_blank">Comprar Ventisol Turbo 6P 40 cm na Shopee agora ↗</a></div>
 <p>Com 44 cm de comprimento, 35 cm de largura e 60 cm de altura, tem motor de 80 W e vazão de 0,73 m³/s, segundo a ficha. Mantém a hélice de 6 pás, a grade Wind Line, até 3 níveis de velocidade, o fusível térmico e os 12 meses de garantia (ver manual e termo).</p>
 <p><strong>Para quem combina:</strong> quem quer mais ar que o modelo de 30 cm sem partir para o maior, em sala ou quarto de tamanho médio.</p>
 <p><strong>Pontos de atenção:</strong></p>
 <ul>
 <li>A diferença de vazão para o de 30 cm é pequena (0,73 contra 0,67 m³/s), enquanto a potência sobe de 52 para 80 W.</li>
 <li>A ficha não informa o peso. Meça a superfície onde ele vai ficar.</li>
-<li>O link da Amazon acima é da versão 127 V. Existe também a de 220 V.</li>
+<li>O link da Shopee acima é da versão preta de 127 V. Existe também a de 220 V.</li>
 </ul>
 
 <h2>Ventisol Turbo 6P 50 cm: o de maior vazão</h2>
@@ -153,7 +153,7 @@ export const article: Article = {
 <li>Combinei onde o cabo vai ficar preso.</li>
 <li>Defini quem limpa o aparelho e quando, sempre desligado da tomada.</li>
 <li>Confirmei o tamanho (30, 40 ou 50 cm) no título do anúncio.</li>
-<li>Conferi preço, prazo e política de troca na Amazon.</li>
+<li>Conferi preço, prazo e política de troca na loja.</li>
 </ul>
 
 <h2>Outros itens que deixam a rotina mais tranquila</h2>
@@ -184,7 +184,7 @@ export const article: Article = {
     {
       question: "O ventilador de mesa Ventisol serve em 127 V e 220 V?",
       answer:
-        "A loja oficial oferece cada modelo nas duas voltagens, e a Amazon tem anúncios separados para cada versão. Os links deste artigo são da versão 127 V. Confira a voltagem da tomada de casa e o título do anúncio antes de comprar, para não ligar o aparelho errado.",
+        "A loja oficial oferece cada modelo nas duas voltagens, e as lojas têm anúncios separados para cada versão. Os links deste artigo são da versão 127 V. Confira a voltagem da tomada de casa e o título do anúncio antes de comprar, para não ligar o aparelho errado.",
     },
   ],
 };
