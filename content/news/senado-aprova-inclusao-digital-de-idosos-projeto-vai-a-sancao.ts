@@ -10,6 +10,7 @@ export const item: NewsItem = {
   sourceUrl: "https://www12.senado.leg.br/noticias/materias/2026/11/25/senado-aprova-estimulo-a-inclusao-digital-de-idosos",
   date: "2026-11-26",
   content: `
+    <div class="callout-box callout-ok"><span class="callout-label">Atualização de 16/12/2026</span><p>O projeto foi sancionado e virou a Lei 15.582, publicada em 15 de dezembro. Veja <a href="/noticias/lei-inclusao-digital-idosos-sancionada-estatuto">o que muda no Estatuto da Pessoa Idosa</a>. O texto abaixo retrata a situação em 26 de novembro.</p></div>
     <p>O Plenário do Senado aprovou na quarta-feira, 25 de novembro de 2026, o projeto de lei 1.257/2021, que trata do acesso da pessoa idosa a tecnologias de informação e comunicação. Segundo a <a href="https://www12.senado.leg.br/noticias/materias/2026/11/25/senado-aprova-estimulo-a-inclusao-digital-de-idosos" target="_blank" rel="noopener noreferrer nofollow">Agência Senado</a>, o texto altera o Estatuto da Pessoa Idosa para prever que os mais velhos devem ter esse acesso, com o objetivo de preservar a saúde mental e cognitiva. A matéria segue agora para a sanção da Presidência da República.</p>
     <p>Isso significa que a mudança <strong>ainda não é lei</strong>. A proposta nasceu na Câmara, de autoria de Paula Belmonte, então deputada federal e hoje deputada distrital (PSDB-DF). No Senado, passou pela Comissão de Assuntos Sociais e pela Comissão de Direitos Humanos antes de chegar ao Plenário.</p>
 
