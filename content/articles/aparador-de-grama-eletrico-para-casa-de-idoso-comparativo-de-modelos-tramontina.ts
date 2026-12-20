@@ -110,7 +110,8 @@ export const article: Article = {
 
 <h2>Tramontina AP1500T: a versão de 1500 W</h2>
 <figure><img src="/images/products/aparador-de-grama-tramontina-ap1500t.jpg" alt="Aparador de grama elétrico Tramontina AP1500T laranja e preto, com protetor e fio de nylon" width="1200" height="1200" loading="lazy"><figcaption>Foto: Tramontina (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0776X8VRQ?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar AP1500T na Amazon agora ↗</a></div>
+<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0776SYTRT?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar AP1500T (127 V) na Amazon agora ↗</a></div>
+<p>O anúncio da Amazon para este modelo que está com estoque agora é o da versão de 127 V. Se a tomada do seu quintal for 220 V, procure a versão 220 V na loja da Tramontina ou em outro vendedor, e confira a corrente na ficha da versão que comprar.</p>
 <p>Tem motor de 1500 W, 3,1 A e rotação máxima de 11.000 rpm, mantendo o mesmo corte de 28 cm e o mesmo fio. Pesa 2,66 kg, quase o mesmo do AP1000T. A ficha não diz que corta mais rápido; informa só a potência e a rotação, então a escolha vale mais para quem prefere motor com folga.</p>
 <p><strong>Faixa de preço:</strong> R$ 220 a R$ 330, consultada na internet em 22/11/2026 (GMAD, Loja Solar, Leroy Merlin e Havan, entre outras), não é o preço da Amazon; confira antes de comprar. <strong>Nota de compradores:</strong> 4,7 de 5 com mais de 4 mil avaliações, segundo o anúncio da Amazon que apareceu na busca.</p>
 <p><strong>Para quem combina:</strong></p>
