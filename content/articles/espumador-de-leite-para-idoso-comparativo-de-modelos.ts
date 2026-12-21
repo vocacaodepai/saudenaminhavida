@@ -87,7 +87,6 @@ export const article: Article = {
 
 <h2>Electrolux EMF10: corpo de inox e garantia de 2 anos</h2>
 <figure><img src="/images/products/espumador-de-leite-electrolux-emf10.jpg" alt="Espumador de leite Electrolux EMF10 em inox com alça preta" width="1000" height="1000" loading="lazy"><figcaption>Foto: Electrolux (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0GSCD8BVQ?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Electrolux EMF10 127 V na Amazon agora ↗</a></div>
 <div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0GSH63J5W?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Electrolux EMF10 220 V na Amazon agora ↗</a></div>
 <p>O EMF10 tem jarra de inox com revestimento antiaderente e quatro modos: espuma espessa, espuma fina, só aquecer e só espumar. A luz apaga quando o preparo termina, e o botão de iniciar também pausa. A <a href="https://loja.electrolux.com.br/espumador-de-leite-soft-crema-electrolux-300ml-experience-emf10-1/p" rel="noopener noreferrer" target="_blank">loja oficial</a> informa 500 W, número diferente do que está no manual, então confira a etiqueta do aparelho. As regras de uso e limpeza abaixo vêm do <a href="https://electrolux.vtexcrm.com.br/DynamicForm/GetFile?dataEntityInstanceId=MN-7ebbe486-d80b-4325-b271-a5a77c7d493b&fileName=A3038490IM_EspumadordeleiteEMF10.pdf" rel="noopener noreferrer" target="_blank">manual do EMF10</a>.</p>
 <p><strong>Para quem combina:</strong> quem quer um aparelho de inox e mais tempo de garantia, e vai usar só com leite.</p>
@@ -96,6 +95,7 @@ export const article: Article = {
 <li>O manual libera apenas leite, animal ou vegetal. Água, café e achocolatado ficam de fora.</li>
 <li>É o mais pesado dos três e o corpo esquenta durante o uso: segure só pela alça.</li>
 <li>Entre dois preparos, espere 3 minutos; a partir do terceiro, pelo menos 5.</li>
+<li>O link acima é da versão de 220 V: a de 127 V estava sem estoque na última conferência. Em casa com tomada de 127 V, escolha outro modelo da tabela.</li>
 </ul>
 
 <h2>WAP WE300: o mais leve e, na consulta, o mais barato</h2>
