@@ -85,7 +85,7 @@ export const article: Article = {
 
 <h2>Giannini Start N-14: o acústico de corpo clássico</h2>
 <figure><img src="/images/products/giannini-violao-start-n-14-n.jpg" alt="Violão acústico de náilon Giannini Start N-14 na cor natural" width="1600" height="1600" loading="lazy"><figcaption>Foto: Giannini (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0912NX9VD?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Giannini Start N-14 na Amazon agora ↗</a></div>
+<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0748YQVVC?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Giannini Start N-14 na Amazon agora ↗</a></div>
 <p>É o violão mais simples da comparação. Segundo a <a href="https://www.giannini.com.br/en/produtos/violao-acustico-giannini-start-n-14-natural-n/" target="_blank" rel="noopener noreferrer">página oficial</a>, o tampo é de linden, o braço é de basswood com tensor bidirecional, a escala e o cavalete são de maple maciço escurecido e a pestana e o rastilho são de ABS. A caixa inclui a chave de ajuste do tensor.</p>
 <p><strong>Para quem combina:</strong> quem quer começar sem eletrônica, tocar em casa, e gastar menos.</p>
 <p><strong>Pontos de atenção:</strong></p>
