@@ -97,14 +97,14 @@ export const article: Article = {
 
 <h2>Giannini Start NF-14 CEQ: o eletroacústico com afinador</h2>
 <figure><img src="/images/products/giannini-violao-start-nf-14-ceq-n.jpg" alt="Violão eletroacústico de náilon Giannini Start NF-14 CEQ com recorte, na cor natural" width="1600" height="1600" loading="lazy"><figcaption>Foto: Giannini (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B075X2YDT8?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Giannini Start NF-14 CEQ na Amazon agora ↗</a></div>
+<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0F7B2JXQ5?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Giannini Start NF-14 CEQ (kit com capa e acessórios) na Amazon agora ↗</a></div>
 <p>A <a href="https://www.giannini.com.br/en/produtos/violao-eletroacustico-giannini-start-nf-14-ceq-natural-n/" target="_blank" rel="noopener noreferrer">página oficial</a> descreve o formato flat cutaway, com corpo de 374 x 286 mm e altura de 80 x 80 mm, o mesmo tampo de linden e o equalizador GN-3T de 3 bandas com afinador e saída P-10. Acompanham a chave do tensor e uma bateria 9V.</p>
 <p><strong>Para quem combina:</strong> quem quer um corpo mais raso, afinar sem aplicativo e, mais adiante, ligar o violão em uma caixa amplificada, como a descrita na <a href="/artigos/caixa-de-som-amplificada-para-idoso-analise-amvox-aca-150-pop">análise da caixa amplificada Amvox</a>.</p>
 <p><strong>Pontos de atenção:</strong></p>
 <ul>
 <li>Custa mais, e o cabo para ligar na caixa não vem listado na página oficial. A ficha cita só a bateria e a chave do tensor.</li>
 <li>A bateria 9V precisa de troca de tempos em tempos; sem ela, só o som acústico funciona.</li>
-<li>A página não informa garantia nem peso. O título do anúncio da Amazon pode não trazer o código CEQ; confira a descrição antes de comprar.</li>
+<li>A página não informa garantia nem peso. O anúncio ligado ao botão vende o NF-14 CEQ em kit com capa e acessórios, então o preço fica acima da faixa do violão sozinho; confira na descrição o que vem na caixa.</li>
 </ul>
 
 <h2>Variação de preço</h2>
