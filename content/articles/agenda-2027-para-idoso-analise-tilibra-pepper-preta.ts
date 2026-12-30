@@ -59,7 +59,7 @@ export const article: Article = {
     ],
     price: "R$ 19 a R$ 20 (faixa consultada na internet em 26/10/2026)",
     bestFor: "A família que quer uma agenda de papel de bolso para compromissos e recados da pessoa idosa, escritos em letra enxuta.",
-    url: "https://www.amazon.com.br/dp/B0HFYPF93N?tag=saudenaminhavida-20",
+    url: "https://www.amazon.com.br/dp/B0HS6K58LV?tag=saudenaminhavida-20",
     affiliate: true,
     ctaLabel: "Ver na Amazon",
   },
@@ -72,7 +72,7 @@ export const article: Article = {
 <h2>O que é a Pepper Preta 2027</h2>
 <p>Segundo a página oficial da Tilibra, é uma agenda costurada de 12,3 x 16,6 cm (cód. 179701), com capa dura de acabamento em relevo, na cor preta, miolo pautado, 160 folhas, visão de um dia por página exceto sábado e domingo e pautas para marcar horários entre 7 e 18 horas. O papel é de 63 g/m², e a ficha informa certificação FSC.</p>
 <figure><img src="/images/products/tilibra-pepper-preta-agenda-2027.jpg" alt="Capa preta da agenda Tilibra Pepper 2027 com o logotipo da marca e o ano na vertical" width="1200" height="1200" loading="lazy"><figcaption>Foto: Tilibra (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0HFYPF93N?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tilibra Pepper Preta 2027 na Amazon agora ↗</a></div>
+<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0HS6K58LV?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tilibra Pepper Preta 2027 na Amazon agora ↗</a></div>
 <p>O anúncio da Amazon que usamos no link traz o mesmo nome, o mesmo formato, as mesmas 160 folhas e a mesma gramatura da página oficial. Mesmo assim, confira o ano e a cor no anúncio antes de finalizar.</p>
 
 <h2>Como avaliamos</h2>
@@ -97,7 +97,7 @@ export const article: Article = {
 
 <h2>Faixa de preço e nota de compradores</h2>
 <p>Em consulta feita em 26/10/2026, vimos a Pepper Preta (cód. 179701) por <strong>R$ 18,90 na Artpel</strong> e por <strong>R$ 19,90 na Microtec Papelaria</strong> (R$ 19,30 à vista). Daí a faixa de <strong>R$ 19 a R$ 20</strong>. Ela foi consultada na internet em 26/10/2026, não é o preço da Amazon; confira antes de comprar. Outras lojas aparecem com valores diferentes, e o preço muda com a data e com o estoque. Não encontramos nota de compradores fora da Amazon, então ela não entra aqui.</p>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0HFYPF93N?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tilibra Pepper Preta 2027 na Amazon agora ↗</a></div>
+<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0HS6K58LV?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tilibra Pepper Preta 2027 na Amazon agora ↗</a></div>
 
 <h2>Para quem vale</h2>
 <ul>

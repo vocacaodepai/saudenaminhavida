@@ -82,7 +82,7 @@ export const article: Article = {
 
 <h2>Tilibra Pepper Preta: a que traz horários impressos</h2>
 <figure><img src="/images/products/tilibra-pepper-preta-agenda-2027.jpg" alt="Capa preta da agenda Tilibra Pepper 2027 com o logotipo da marca e o ano na vertical" width="1200" height="1200" loading="lazy"><figcaption>Foto: Tilibra (imagem oficial do produto)</figcaption></figure>
-<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0HFYPF93N?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tilibra Pepper Preta 2027 na Amazon agora ↗</a></div>
+<div class="buy-btn"><a href="https://www.amazon.com.br/dp/B0HS6K58LV?tag=saudenaminhavida-20" rel="sponsored noopener noreferrer" target="_blank">Comprar Tilibra Pepper Preta 2027 na Amazon agora ↗</a></div>
 <p>Segundo a página oficial, a Pepper tem capa dura, 160 folhas, um dia por página exceto sábado e domingo e pautas para marcar horários entre 7 e 18 horas. É a mais sóbria das três, toda preta, sem estampa. Já fizemos uma <a href="/artigos/agenda-2027-para-idoso-analise-tilibra-pepper-preta">análise só dela</a>, com a nota completa.</p>
 <p><strong>Para quem combina:</strong> quem tem visitas, entregas e compromissos com hora marcada e gosta de ver as horas numeradas na página. <strong>Pontos de atenção:</strong> a ficha que lemos não cita fitilho nem garantia, e o espaço de sábado e domingo é menor.</p>
 
