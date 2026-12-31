@@ -10,6 +10,8 @@ export const item: NewsItem = {
   sourceUrl: "https://www.mixvale.com.br/2026/12/13/cadastro-biometrico-para-bolsa-familia-bpc-e-inss-vai-ate-31-12/",
   date: "2026-12-14",
   content: `
+    <div class="callout-box callout-warn"><span class="callout-label">Atualização em 31/12/2026</span><p>O prazo mudou. Quem já recebe o BPC está dispensado da biometria até 30 de junho de 2027. Veja as <a href="/noticias/biometria-do-inss-e-bpc-prazo-vai-ate-30-de-junho-de-2027">novas datas da biometria do INSS e do BPC</a>. O texto abaixo mostra a regra como era em 14 de dezembro.</p></div>
+
     <p>Quem já recebe o Benefício de Prestação Continuada (BPC) e não tem biometria registrada em nenhuma base oficial tem até 31 de dezembro de 2026 para se regularizar. O prazo aparece em reportagem da <a href="https://www.mixvale.com.br/2026/12/13/cadastro-biometrico-para-bolsa-familia-bpc-e-inss-vai-ate-31-12/" target="_blank" rel="noopener noreferrer nofollow">Mix Vale publicada neste domingo (13)</a>, que também inclui o Bolsa Família e alguns auxílios do INSS. A regra está ligada à Portaria Conjunta MDS/INSS nº 36, de fevereiro de 2026.</p>
 
     <p>Na prática, muita gente não precisa fazer nada. Quem já teve digitais e foto coletadas ao tirar um documento aceito pelo governo atende à exigência por enquanto. O portal <a href="https://www.contadores.cnt.br/noticias/tecnicas/2026/02/18/conheca-as-regras-de-transicao-do-cadastro-biometrico-para-beneficios-da-seguridade-social.html" target="_blank" rel="noopener noreferrer nofollow">Contadores.cnt.br</a>, ao resumir a portaria, confirma a data de 31 de dezembro para a manutenção e a revisão do BPC.</p>
