@@ -33,9 +33,9 @@ export const article: Article = {
     { label: "Anvisa: Disque-Intoxicação", url: "https://www.gov.br/anvisa/pt-br/assuntos/agrotoxicos/disque-intoxicacao" },
   ],
   content: `
-    <p>Para receber netos de férias na casa dos avós sem cansar ninguém, combine antes da mala: quantos dias, quem cuida em cada horário, quem paga as despesas extras e o que a casa precisa mudar. Uma conversa de meia hora entre pais e avós, com tudo anotado, evita quase todo atrito de janeiro.</p>
+    <p>Para receber netos de férias na casa dos avós sem cansar ninguém, combine antes da mala: quantos dias, quem cuida em cada horário, quem paga as despesas extras e o que a casa precisa mudar. Uma conversa entre pais e avós, com tudo anotado, ajuda a evitar mal-entendido em janeiro.</p>
 
-    <p>Muitos avós adoram a casa cheia e não sabem dizer que três semanas seguidas é demais. Se você é filho ou filha e vai deixar as crianças, a tarefa de perguntar é sua. Se você cuida de um pai idoso que vai receber os netos, vale o mesmo.</p>
+    <p>Há avós que adoram a casa cheia e não conseguem dizer que três semanas seguidas é demais. Se você é filho ou filha e vai deixar as crianças, a tarefa de perguntar é sua. Se você cuida de um pai idoso que vai receber os netos, vale o mesmo.</p>
 
     <h2>O que combinar antes de os netos chegarem?</h2>
     <p>Comece pelo calendário. Marque o dia de chegada, o dia de ida embora e as datas em que os avós têm compromisso, como consulta, banco ou encontro com amigos. O período pode ser menor do que o imaginado, e começar com uma semana é um bom teste.</p>
@@ -83,7 +83,7 @@ export const article: Article = {
     <p>Há mais ideias em <a href="/artigos/atividades-entre-avos-e-netos-ideias-simples-para-fazer-em-casa">atividades entre avós e netos</a>. Em dia de muito calor, prefira a parte mais fresca da casa e veja <a href="/artigos/casa-fresca-no-verao-para-idoso-ventilador-cortinas-e-horarios-da-rotina">como ajustar ventilador, cortinas e horários no verão</a>.</p>
 
     <h2>Dinheiro: quem paga o quê</h2>
-    <p>O mercado sobe, o ventilador fica ligado mais tempo e sempre aparece um sorvete. Muitos avós pagam tudo calados e apertam o orçamento do mês. Os pais podem deixar um valor combinado antes, ou fazer a compra grande na chegada.</p>
+    <p>O mercado sobe, o ventilador fica ligado mais tempo e sempre aparece um sorvete. Se ninguém toca no assunto, os avós podem pagar tudo sozinhos e apertar o orçamento do mês. Os pais podem deixar um valor combinado antes, ou fazer a compra grande na chegada.</p>
     <p>Anote o que foi gasto, sem cobrança. A <a href="/artigos/planilha-de-gastos-com-o-idoso-como-organizar-e-dividir-custos">planilha de gastos com o idoso</a> pode ganhar uma aba para o mês de férias, e no ano seguinte a família já sabe quanto reservar.</p>
 
     <h2>Viajar com os netos: que documentos levar</h2>
